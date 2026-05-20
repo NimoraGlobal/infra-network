@@ -1,3 +1,6 @@
+# Local .VSCode directories
+.vscode/
+
 # Local .terraform directories
 .terraform/
 
